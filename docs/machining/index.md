@@ -27,5 +27,5 @@ If you're new, read these in order:
 | [Grinding Wheel](grinding-wheel.md) | Grinding steel safely, the tool rest gap, and why aluminum never goes on it. |
 | [Deburring](deburring.md) | Blades, countersinks, files and Scotch-Brite for removing sharp edges. |
 | [Lathe](lathe.md) | Our benchtop lathe: belt speed changes, the three-jaw chuck, facing, turning, drilling, parting and shutting off the DRO. |
-| [CAM in Fusion 360](cam-fusion.md) | Exporting from Onshape, setup, tools, contour/pocket/hole toolpaths, tabs and posting. |
-| [Laguna CNC Router](laguna-cnc.md) | Fixturing the sheet, loading a cutter, zeroing, running the job and cleanup. |
+| [CAM in Fusion 360](cam-fusion.md) | From Onshape release to G-code: STEP export, setups for plates and tubes, tools, toolpaths, tabs and posting. |
+| [Laguna CNC Router](laguna-cnc.md) | From Onshape release to cut part: the vacuum table for plates, the tube jig for tubing, zeroing, running the job and cleanup. |

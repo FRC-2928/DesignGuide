@@ -15,7 +15,7 @@ If you're new, read these in order:
 | Page | What it covers |
 |---|---|
 | [Tools We Use](tools.md) | Hex keys (ball-end vs straight), wrenches, rivet tools, pliers and cutters. |
-| [Torque Wrench](torque-wrench.md) | Click, beam and preset wrenches, how to use and store them, where torque values come from. |
+| [Torque Wrench](torque-wrench.md) | Torquing the power and CAN terminal screws on Kraken motors to WCP/CTRE spec. |
 | [Torque Striping](torque-striping.md) | Paint-pen marks that show a loose bolt, and checking them between matches. |
 | [Avoiding Cross-Threading](cross-threading.md) | Starting bolts straight, and repairing threads with a tap or insert. |
 | [Stripped Screws](stripped-screws.md) | Preventing stripped heads, threadlocker colors, and removal methods. |

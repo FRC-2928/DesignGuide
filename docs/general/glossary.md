@@ -71,7 +71,7 @@ Words you'll hear around the shop, and where to read more about each one. Use yo
 | Cross-threading | Starting a bolt crooked so its threads cut across the real ones and ruin them. | [Cross-Threading](../assembly/cross-threading.md) |
 | Loctite (threadlocker) | A liquid put on threads so bolts don't vibrate loose. Blue can be removed with hand tools; red usually needs heat. | [Stripped Screws](../assembly/stripped-screws.md) |
 | Master link | A removable chain link that lets you join or break chain without a chain tool. | [Chain](../assembly/chain.md) |
-| Nylock nut | A nut with a nylon ring inside that grips the bolt so it doesn't back off. | [Torque Wrench](../assembly/torque-wrench.md) |
+| Nylock nut | A nut with a nylon ring inside that grips the bolt so it doesn't back off. | [Tools We Use](../assembly/tools.md) |
 | Press fit | A fit so tight the part has to be pushed in with force. | [Pressing In Bearings](../assembly/bearings.md) |
 | Screw extractor | A reverse-threaded bit that grips a stripped screw so you can back it out. | [Stripped Screws](../assembly/stripped-screws.md) |
 | Slip fit | A fit loose enough to slide in by hand. | [Pressing In Bearings](../assembly/bearings.md) |

@@ -73,7 +73,6 @@ See them in use in the [Origin Cube example document](https://cad.onshape.com/do
 
 !!! note "Screenshots and video to add"
     - A sketch dimension box showing the `#` variable list.
-    - A sprocket circle whose diameter comes from a chain function.
 
 ### What can be a plain number
 
@@ -86,10 +85,9 @@ If you're not sure, ask. For anything that spins, drives or carries a belt or ch
 
 ### Common mistakes
 
-- Typing a diameter because it "looks right."
 - Using the wrong fit, for example a clearance hole where a tap size belongs.
 - Leaving Origin Cube's function and variable options off.
-- Copying a number from another sketch instead of using the function again.
+
 
 ### More to read
 

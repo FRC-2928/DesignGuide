@@ -1,16 +1,10 @@
 # Pressing In Bearings
 
-!!! note "Coming soon"
-    This page is still being written.
-
-<!--
 Installing bearings square without damaging them.
 
 ## When you need this
 
-A **ball bearing** lets a shaft spin smoothly in a plate. It has an **outer race** (the outside ring), an **inner race** (the inside ring that the shaft goes through) and a row of steel balls between them. The most common FRC bearing is a flanged bearing with a 1.125" outside diameter and a 1/2" hex bore, often called an FR8 size. It sits in a hole in a gearbox plate or a tube, and a hex shaft slides through it.
-
-You need this page when a bearing is going into a hole that's tight enough that it won't just drop in.
+A **ball bearing** lets a shaft spin smoothly in a plate. It has an **outer race** (the outside ring), an **inner race** (the inside ring that the shaft goes through) and a row of steel balls between them. The most common FRC bearing is a flanged bearing with a 1.125" outside diameter and a 1/2" hex bore. It sits in a hole in a gearbox plate or a tube, and a hex shaft slides through it.
 
 ## Press fit vs slip fit
 
@@ -23,7 +17,7 @@ The difference between them is a few thousandths of an inch, less than the thick
 
 The shaft usually slides through the inner race with a slip fit. A 1/2" hex shaft should slide through a hex bearing without force. If it doesn't, check the shaft for burrs before you push harder.
 
-Thin or soft material (like 1/8" polycarbonate) can't hold a press fit well. AndyMark sells small aluminum bearing plates for that case.
+Thin or soft material (like 1/8" polycarbonate) can't hold a press fit well. In cases like these, ensure a bearing retaining hat (sold by WCP, Andymark, or machined in house) is used to keep the bearing from popping out. A loose bearing with no retention method is NEVER acceptable.
 
 ## Tools
 
@@ -35,20 +29,20 @@ An **arbor press** is a bench-mounted press. You pull a long handle, and a gear 
 
 ### Bearing press tool
 
-A **bearing driver** (or bearing press tool) is a disc or cup that sits between the ram and the bearing. It's sized to push only on the outer race. A bearing driver kit has a set of discs for different sizes.
+A **bearing driver** (or bearing press tool) is a disc or cup that sits between the ram and the bearing. It's sized to push only on the outer race. We have made a few on the lathe, so ensure you have the proper tool before pressing in the bearing.
 
 If you don't have a driver that fits, use a **socket** from a socket set with an outside diameter just a little smaller than the bearing's outer race. It should touch the outer race and not the inner race or the seal.
 
-A **bench vise** with soft jaws and a socket can work for a small bearing if there's no press nearby. Don't hammer a bearing in. NSK, a bearing maker, says hammering is only for small bearings with light fits when no press is available, and even then it's easy to damage them.
+A **bench vise** with soft jaws and a socket can work for a small bearing if there's no press nearby. Don't hammer a bearing in. Hammering is only for small bearings with light fits when no press is available, and even then it's easy to damage them.
 
 ## Steps
 
 1. **Check the hole.** Deburr the edge of the hole with a deburring tool so it doesn't shave the bearing. Wipe out chips.
 2. **Check the bearing.** Spin it with your fingers. It should feel smooth. If it's gritty before you start, use a different one.
-3. **Support the part.** Set the plate on the press table so the area right around the hole is supported. If it's a tube, make sure the press won't crush the tube walls.
+3. **Support the part.** Set the plate on the press table so the area right around the hole is supported. If it's a tube, make sure the press won't crush the tube walls. This is critical, as an unsupported plate can get bent and require re-machining.
 4. **Start it square.** Set the bearing on the hole, flange up, and make sure it isn't tilted.
 5. **Put the driver or socket on the outer race only.** This is the most important step. When you press a bearing into a hole, the outer race is the part with the tight fit, so that's where the force goes.
-6. **Press slowly.** Pull the handle smoothly. If the bearing starts to tilt, stop, back off, and straighten it.
+6. **Press slowly.** Pull the handle smoothly. If the bearing starts to tilt, stop, back off, and straighten it. If it is taking excessive force to press in or if you notice the part bending, **stop** and get a mentor to see if the hole needs to be upsized.
 7. **Stop when it seats.** You'll feel the force jump when the flange touches the plate. Don't keep pushing.
 8. **Spin it again.** It should still feel smooth. If it feels notchy or rough now, it was damaged during pressing. Replace it.
 
@@ -63,9 +57,6 @@ A **bench vise** with soft jaws and a socket can work for a small bearing if the
 4. Spin the removed bearing. If you pushed on the inner race or it feels rough, throw it away. Bearings are cheap compared to a gearbox that fails.
 
 A flanged bearing can only come out the way it went in, pushed from the side without the flange.
-
-!!! question "2928: fill in"
-    Do we have an arbor press and a bearing driver set, and where are they? Which hole sizes do we use in CAD for slip fit and press fit FR8 bearings on our router and printers?
 
 !!! tip "Photo needed"
     A photo of a socket sitting on the outer race of a flanged bearing in our arbor press, ready to press. Ideally a second photo showing the wrong way (socket on the inner race) marked with an X.
@@ -85,4 +76,4 @@ A flanged bearing can only come out the way it went in, pushed from the side wit
 - [NSK: Bearing mounting](https://www.nsk.com/am-en/tools-resources/bearings/maintenance/bearing-mounting/), how a bearing maker says to press bearings
 - [Wikipedia: Brinelling](https://en.wikipedia.org/wiki/Brinelling), what happens when force goes through the balls
 - [AndyMark: 1.125 in. Bearing Plate](https://www.andymark.com/products/1-125-in-bearing-plate), for mounting FR8 bearings in thin material
--->
+
