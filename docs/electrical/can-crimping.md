@@ -2,11 +2,9 @@
 
 How to put a Molex SL connector on a CAN wire so it never drops out mid-match.
 
-## When you need this
+CAN is the network that carries every command from the robot controller to the motor controllers, so it's the most important wiring on the robot. One bad CAN crimp can take out every device after it on the chain.
 
-Any time you make or repair a CAN cable. CAN is the network that carries every command from the robot controller to the motor controllers, so it's the most important wiring on the robot. One bad CAN crimp can take out every device after it on the chain.
-
-Take your time with these. A CAN crimp that "probably looks fine" isn't good enough.
+Go slow on these. If you're not certain a crimp is good, redo it.
 
 ## Why Molex SL
 
@@ -77,8 +75,10 @@ The TPA is one-time use. Once it's snapped in, plan on using a new one if you ta
 
 Use the Molex crimper. Generic "open barrel" crimpers can work with a positioning jig, but they're much easier to get wrong, and the crimp specs on this page only apply to Molex terminals in Molex tooling.
 
+<!--
 !!! tip "Photo needed"
     Close-up of our Molex 63811-8700 with a terminal sitting in the 22–24 AWG nest, so students can see which nest and which way the terminal faces.
+-->
 
 ## Steps
 
@@ -118,7 +118,7 @@ Strip only one wire at a time and crimp it right away, so the strands don't get 
 
 ### 4. Inspect the crimp
 
-This is the step that matters most. Look at every crimp under good light. A magnifier or a phone camera zoomed in helps a lot.
+Check every crimp under good light before it goes in a housing. A magnifier or a phone camera zoomed in helps a lot.
 
 <figure markdown="span">
   ![A good crimp seen from the top and side: insulation and strands visible in the window, strand tips visible at the front](images/molex-sl-good-crimp.png){ width="420" }
@@ -164,8 +164,10 @@ Then give it a **tug test.** Hold the terminal and pull the wire gently, like pu
 
 SL terminals are cheap and redoing a crimp takes a minute. Finding a bad CAN crimp on the field can take a whole event. When in doubt, cut it off and do it again.
 
+<!--
 !!! tip "Photo needed"
     Close-up photos through a magnifier of one good SL crimp and a few bad ones (insulation in the conductor crimp, no brush, stray strand, bent terminal). Keep the bad samples in a labeled bag as a reference board.
+-->
 
 ### 5. Put the terminals in the housing
 
@@ -230,10 +232,10 @@ See [Strain Relief](strain-relief.md) and [Wire Routing](routing.md) for more.
 - Using tin terminals, or mixing tin and gold.
 - Stripping too long, so bare copper sticks into the contact area, or too short, so the conductor crimp grabs insulation.
 - Using the wrong nest on the crimper. The 32–36 AWG nest is for much thinner wire.
-- Skipping the TPA "because it clicked." The metal tab alone is what lets terminals back out over a season.
+- Skipping the TPA. The metal tab alone lets terminals back out over a season.
 - Plugging two halves together without hearing the click, then never doing the pull check.
 - No strain relief, so every bump pulls on the crimp.
-- Keeping a crimp that "looks mostly fine." Redo it.
+- Keeping a crimp you're not sure about. Redo it.
 
 ## Learn more
 

@@ -18,7 +18,7 @@ Two tools are required for every 2928 designer.
 | Tool | What it is | What it is for |
 |---|---|---|
 | [Origin Cube](https://cad.onshape.com/documents/321c197a842fc5f1a29e6621/w/fc3cdd5ca7edcd93e02f13cc/e/c66db2b954da7f29d438195a) | A FeatureScript | Creates the shared origin every Part Studio starts from, and adds fastener hole size variables (tap, close fit, clearance, heat-set insert), belt and chain functions, and gear and sprocket diameter offsets. Rules 1 and 5. |
-| FRC Design App | An app from the Onshape App Store, formerly called MKCad | A searchable library of FRC off-the-shelf parts (motors, wheels, bearings, extrusions) you insert into Part Studios and assemblies. |
+| FRC Design App | An app from the Onshape App Store | A searchable library of FRC off-the-shelf parts (motors, wheels, bearings, extrusions) you insert into Part Studios and assemblies. |
 
 ### Install a FeatureScript (Origin Cube and the rest)
 

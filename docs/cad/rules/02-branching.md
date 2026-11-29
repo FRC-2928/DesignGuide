@@ -32,7 +32,7 @@ gitGraph
     merge "Drivetrain - module spacing"
 ```
 
-- You don't open Main to "just fix one thing." You make a branch first, even for small changes.
+- Even for a one-line fix, make a branch first. You don't edit Main directly.
 - One branch is for **one job** (the "scope"), such as adding a wrist pivot to the intake. Don't mix unrelated changes in one branch if possible.
 - A mentor or subsystem lead looks over the changes before they're merged.
 - Main always holds the last reviewed state of the document.
@@ -71,8 +71,10 @@ Use the description field for the details.
 5. Click **Create**. Leave the option to open the new workspace checked.
 6. Look at the top of the screen and confirm the workspace name shows your branch, not Main. Do your work only after this check.
 
+<!--
 !!! note "Screenshot to add"
     The Versions and history panel with the right-click menu showing Branch to create workspace.
+-->
 
 ### Work on the branch
 
@@ -85,8 +87,10 @@ Use the description field for the details.
 2. Use the **Compare** option to compare your workspace with its starting version or with Main. Onshape highlights what was added, changed or removed.
 3. Walk through the changes with your reviewer. Check the other rules in this document are followed, and that edits made are compatible with what you are merging into.
 
+<!--
 !!! note "Screenshot to add"
     The compare view showing changed parts highlighted.
+-->
 
 ### Merge into Main
 
@@ -97,14 +101,16 @@ Use the description field for the details.
 5. Confirm the merge. Onshape adds a merge entry to Main's history.
 6. Check that Main looks right, then let the team know it's merged.
 
+<!--
 !!! note "Screenshot to add"
     The merge window with Compare with base visible.
+-->
 
 ### Common mistakes
 
 - Editing without checking which workspace is open. Look at the top of the screen first, every time.
 - Branches that sit for weeks and drift far from Main. Merge Main into your branch often, and finish branches quickly.
-- Merging unreviewed work "because it's small."
+- Merging without a review, even for small changes.
 - Several unrelated jobs in one branch, which makes review hard.
 
 ### More to read

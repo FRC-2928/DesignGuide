@@ -2,11 +2,9 @@
 
 Removing sharp edges so parts fit and nobody gets cut.
 
-## When you need this
+Drilling, sawing, routing and turning all leave a **burr**: a thin, sharp lip of metal pushed up along the edge of a cut. Burrs cut hands and wires, stop parts from sitting flat against each other, and keep bearings and shafts from sliding in. A plate with burrs on its holes won't bolt flat to a tube, and a hex shaft with a burr on the end won't go through the bearing.
 
-After every cut, on every part. Drilling, sawing, routing and turning all leave a **burr**: a thin, sharp lip of metal pushed up along the edge of a cut. Burrs cut hands and wires, stop parts from sitting flat against each other, and keep bearings and shafts from sliding in. A plate with burrs on its holes won't bolt flat to a tube, and a hex shaft with a burr on the end won't go through the bearing.
-
-A part isn't finished until it's deburred. Run a finger lightly along the edge once you think you're done (carefully, along the edge, not across it). It should feel smooth, not scratchy.
+A part isn't finished until it's deburred. Run a finger lightly along the edge once you think you're done (carefully). It should feel smooth, not scratchy.
 
 ## Tools
 
@@ -45,12 +43,6 @@ Abrasive nylon pads (and wheels). Rubbing a part with a Scotch-Brite pad takes o
 5. For router-cut plates, run the deburring blade around the outside and every pocket. Cut off and file down any leftover tabs (see [CAM in Fusion](cam-fusion.md)).
 6. Check by feel and by eye. Test-fit bearings, shafts and bolts.
 7. Sweep up the chips. Aluminum slivers in the carpet or on a workbench end up in someone's hand.
-
-## Common mistakes
-
-- Skipping the inside of tube holes.
-- Pressing so hard with the countersink that it leaves a big chamfer.
-- Leaving a part "for someone else to deburr." Do it when you make it.
 
 ## Learn more
 

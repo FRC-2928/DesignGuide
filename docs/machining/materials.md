@@ -68,7 +68,7 @@ For all of them: sharp tools, no oil, and a steady feed so the tool makes chips 
 | Nylon | Medium, sharp tool | None | Stringy chips, fuzzy edges | Sharp blade |
 | HDPE / UHMW | Medium, sharp tool | None | Melting, springy undersize holes | Sharp blade |
 
-The SFM numbers come from the [University of Florida speeds and feeds table](https://web.mae.ufl.edu/designlab/Advanced%20Manufacturing/Speeds%20and%20Feeds/Speeds%20and%20Feeds.htm). Use them with the RPM formula on [Machining Basics](machining-basics.md#speeds-and-feeds-in-plain-words).
+Use these SFM numbers with the RPM formula on [Machining Basics](machining-basics.md#speeds-and-feeds-in-plain-words).
 
 ## Common mistakes
 

@@ -6,9 +6,7 @@
 <!--
 Starting bolts straight so the threads aren't ruined.
 
-## When you need this
-
-Every time you put a bolt into a nut or a tapped hole. **Cross-threading** means the bolt's threads start in the wrong groove, usually because the bolt is tilted. Instead of following the threads in the hole, the bolt cuts new, crooked ones. It feels tight early, it never seats properly, and it can wreck the hole.
+**Cross-threading** means the bolt's threads start in the wrong groove, usually because the bolt is tilted. Instead of following the threads in the hole, the bolt cuts new, crooked ones. It feels tight early, it never seats properly, and it can wreck the hole.
 
 Robot parts are mostly aluminum, and steel bolts cut aluminum easily. One cross-threaded #10-32 bolt can ruin a tapped hole in a gearbox plate that took an hour to machine.
 
@@ -74,7 +72,7 @@ The basic Heli-Coil steps are drill, tap, install, and break off the tang. Follo
 ## Common mistakes
 
 - Starting a bolt with a drill.
-- Forcing a bolt that's getting tight early, "because it'll loosen up."
+- Forcing a bolt that gets tight early. It won't loosen up. Back it out and check it.
 - Mixing up #10-24 and #10-32 bolts. They look almost identical. Keep them in separate bins.
 - Reusing a bolt that cross-threaded.
 - Tightening the first bolt on a plate all the way before the others are started, which pulls the rest of the holes out of line.

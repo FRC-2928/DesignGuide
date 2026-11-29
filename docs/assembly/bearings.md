@@ -2,8 +2,6 @@
 
 Installing bearings square without damaging them.
 
-## When you need this
-
 A **ball bearing** lets a shaft spin smoothly in a plate. It has an **outer race** (the outside ring), an **inner race** (the inside ring that the shaft goes through) and a row of steel balls between them. The most common FRC bearing is a flanged bearing with a 1.125" outside diameter and a 1/2" hex bore. It sits in a hole in a gearbox plate or a tube, and a hex shaft slides through it.
 
 ## Press fit vs slip fit
@@ -58,8 +56,10 @@ A **bench vise** with soft jaws and a socket can work for a small bearing if the
 
 A flanged bearing can only come out the way it went in, pushed from the side without the flange.
 
+<!--
 !!! tip "Photo needed"
     A photo of a socket sitting on the outer race of a flanged bearing in our arbor press, ready to press. Ideally a second photo showing the wrong way (socket on the inner race) marked with an X.
+-->
 
 ## Common mistakes
 

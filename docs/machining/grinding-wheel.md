@@ -15,8 +15,10 @@ The bench grinder has two abrasive wheels spinning at high speed. You hold steel
 
 It's one of the more dangerous tools in the shop. The wheel spins fast enough that a cracked wheel can break apart and throw pieces, and it throws a constant shower of hot sparks and grit.
 
+<!--
 !!! tip "Photo needed"
     A photo of our bench grinder 
+-->
 
 ## What not to grind
 
@@ -53,11 +55,10 @@ As the wheel wears down, the gaps grow, so they need adjusting. Ask a mentor to 
 
 ## Common mistakes
 
-- Grinding aluminum. This is the big one.
+- Grinding aluminum. It will quickly clog up the wheel
 - Wearing gloves because the part is hot. Cool the part in water instead.
 - Grinding on the side of the wheel.
-- Standing in front of the wheel when switching it on.
-- Pushing hard. The wheel does the work, and pressure heats the part and the wheel.
+- Pushing hard. Your part can catch and get pulled in, or the wheel could get damaged.
 
 ## Learn more
 

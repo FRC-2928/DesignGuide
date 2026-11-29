@@ -2,14 +2,11 @@
 
 The vocabulary and habits you need before touching any machine.
 
-## When you need this
+Every other machining page assumes you can measure a part, mark where a hole goes, hold the part so it can't move, and read the drawing that tells you what to make.
 
-Read this before your first shop session. Every other machining page assumes you can measure a part, mark where a hole goes, hold the part so it can't move, and read the drawing that tells you what to make. Some basic rules that apply to any machining are listed below:
+Before you run any machine, go through the basics on [Shop Safety](../general/safety.md): glasses on, no gloves on anything that spins, hair and sleeves back, jewelry off. Two more habits:
 
-- Safety glasses on whenever anything in the shop is running, not only your machine.
-- **NO GLOVES** on anything that spins (drill press, lathe, grinder, router). A glove can catch and pull your hand in.
-- Tie back long hair, roll up or remove loose sleeves, and take off rings, watches and necklaces.
-- Clear chips with a brush, never your hand. Aluminum chips are sharp enough to cut you.
+- Clear chips with a brush when possible, as aluminum chips are sharp and could cut you.
 - Stop the machine before you measure, adjust or reach in.
 
 ## Measuring and marking
@@ -69,7 +66,7 @@ Each material has a **cutting speed**: how fast the cutting edge can move across
 
 **RPM = (cutting speed in SFM x 3.82) / tool diameter in inches**
 
-Typical starting cutting speeds for high-speed steel (HSS) tools, from the [University of Florida design lab speeds and feeds page](https://web.mae.ufl.edu/designlab/Advanced%20Manufacturing/Speeds%20and%20Feeds/Speeds%20and%20Feeds.htm):
+Typical starting cutting speeds for high-speed steel (HSS) tools:
 
 | Material | Cutting speed (SFM) |
 |---|---|
@@ -88,7 +85,7 @@ Some rules of thumb that follow from the formula:
 
 ## Holding the work
 
-Every part must be clamped. A part held by hand can grab and spin on a drill press, and a spinning plate will cut you. This is the most common way people get hurt on a drill press.
+Every part gets clamped, on every machine. The table below shows what to clamp with.
 
 | Tool | Use it for |
 |---|---|
@@ -112,12 +109,12 @@ A **drawing** is a 2D picture of a part with all the sizes on it. Mentors and de
 
 ## Common mistakes
 - Skipping the center punch and getting a hole that "walked" off the mark.
-- Holding a part by hand on the drill press "just for one hole."
-- Wearing gloves near a spinning tool.
+- Measuring with the caliper in mm mode.
+- Drilling through with no scrap block underneath, so the bit goes into the vise or table.
 
 ## Learn more
 
-- [University of Florida design lab: speeds and feeds](https://web.mae.ufl.edu/designlab/Advanced%20Manufacturing/Speeds%20and%20Feeds/Speeds%20and%20Feeds.htm), with the cutting speed table used above
+- [University of Florida design lab: speeds and feeds](https://web.mae.ufl.edu/designlab/Advanced%20Manufacturing/Speeds%20and%20Feeds/Speeds%20and%20Feeds.htm), with cutting speeds for more materials
 - [Travers Tool: how to read a dial caliper](https://solutions.travers.com/metalworking-machining/measuring-inspection/how-to-read-a-dial-caliper)
 - [AJAC: Dial Caliper 101](https://www.ajactraining.org/blog/dial-caliper-101/), with a short video
 - [FIRST: FRC tool recommendations](https://community.firstinspires.org/hubfs/web/program/frc/resources/frc-tool-recommendations.pdf), covering basic measuring and workholding tools

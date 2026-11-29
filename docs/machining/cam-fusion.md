@@ -2,9 +2,7 @@
 
 Turning a released Onshape part into a toolpath for the router.
 
-## When you need this
-
-Before any part can be cut on the [CNC router](laguna-cnc.md). **CAM** (computer-aided manufacturing) is the step between the CAD model and the machine. You tell the software what stock you have, which cutter to use and which edges to cut. It calculates the **toolpath** (the exact route the cutter follows) and writes it out as **G-code**, the text file of move commands the router reads.
+**CAM** (computer-aided manufacturing) is the step between the CAD model and the [CNC router](laguna-cnc.md). You tell the software what stock you have, which cutter to use and which edges to cut. It calculates the **toolpath** (the exact route the cutter follows) and writes it out as **G-code**, the text file of move commands the router reads.
 
 We design in Onshape but do CAM in Autodesk Fusion (still often called Fusion 360), which has free CAM for students and educators.
 
@@ -175,7 +173,7 @@ Cuts along an edge. Use it for the outside profile and for holes bigger than the
 
 1. **Tool** tab: pick the cutter.
 2. **Geometry** tab: click the bottom edge of the part's outline. Check the red arrow shows the cutter on the **outside** of the part (or inside, for a hole). If it's on the wrong side, the part comes out a cutter-width too small.
-3. **Heights** tab: Bottom height a little below the stock bottom.
+3. **Heights** tab: Bottom height a little above the stock bottom.
 4. **Passes** tab: turn on **Multiple depths** and set **Maximum roughing stepdown** so it cuts in several shallow passes.
 5. **Linking** tab: use a ramp entry so the cutter spirals or slopes down into the material instead of plunging straight down.
 

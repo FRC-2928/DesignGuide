@@ -30,7 +30,7 @@ We only use cutting taps, so the table below lists the standard 75% thread drill
 | M4x0.7 | 3.3 mm | |
 | M5x0.8 | 4.2 mm | |
 
-Source: [Little Machine Shop's tap drill chart](https://www.littlemachineshop.com/reference/tapdrill.php) (metric sizes are the standard "diameter minus pitch").
+Metric tap drills follow a simple rule: diameter minus pitch. For M5x0.8, that's 5 - 0.8 = 4.2 mm.
 
 The **clearance** column is the hole a screw passes through without threading in, like the hole in the plate you're bolting on. In Onshape, the Origin Cube FeatureScript has variables for tap and clearance sizes (see [Getting Started](../cad/getting-started.md)).
 

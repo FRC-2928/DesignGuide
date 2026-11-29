@@ -2,10 +2,6 @@
 
 Voltage, current and resistance, and why they matter on a 12 V robot.
 
-## When you need this
-
-Read this before you touch any wiring. Everything else in the Electrical section (wire sizes, crimps, breakers) makes more sense once you know why a wire gets hot and why a loose connection makes a robot stutter.
-
 ## Voltage, current and resistance
 
 A battery pushes electrons through a wire, through a device, and back to the battery. Three numbers describe that loop:
@@ -56,7 +52,7 @@ Thicker wire has less resistance, so it can carry more current without getting h
 
 ### Which gauge for which circuit
 
-These minimums come from the 2026 FRC Game Manual (rules R609 and R622, Table 8-4). The 2027 manual comes out at Kickoff in January 2027, so check it then.
+These are the minimum wire sizes the rules allow (R609, R622 and Table 8-4 in the 2026 manual). The 2027 manual comes out at Kickoff in January 2027, so check it then.
 
 | Circuit | Protected by | Minimum wire |
 |---|---|---|

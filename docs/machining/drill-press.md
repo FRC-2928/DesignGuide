@@ -13,7 +13,7 @@ Any hole that a hand drill can't put in the right place or straight enough: bear
 
 The parts you'll use:
 
-- **Chuck**: the three-jaw clamp that holds the drill bit. Tightened with a **chuck key**.
+- **Chuck**: the three-jaw clamp that holds the drill bit. Ours is a keyless chuck, so you tighten it by hand.
 - **Quill**: the part that moves down when you pull the **feed handles**.
 - **Table**: where the vise or part sits. It moves up and down the **column** and locks in place.
 - **Depth stop**: a nut on a threaded rod that stops the quill at a set depth.
@@ -22,8 +22,7 @@ The parts you'll use:
 ## Safety
 
 - Safety glasses, always. No gloves. Hair tied back, sleeves rolled up.
-- **Never leave the chuck key in the chuck.** If the machine starts with the key in, it gets thrown across the room. Take the key out and put it down every single time, even if you're about to use it again.
-- **Clamp every part.** If a drill grabs a hand-held part, the part spins with the bit and cuts whoever is holding it. This is the most common drill press injury.
+- **Clamp every part.** If a drill grabs a hand-held part, the part spins with the bit and cuts whoever is holding it. This is the most common drill press injury. It almost always happens as the drill breaks through the bottom of the hole, when the bit grabs.
 - Clear chips with a brush, with the spindle stopped. Long stringy chips can wrap around the bit. Stop the machine to clear them.
 - Never reach under or around the spinning bit.
 
@@ -61,7 +60,7 @@ Change speeds with the machine off and unplugged or locked out, especially if it
 ## Steps
 
 1. Lay out and center punch the hole (see [Machining Basics](machining-basics.md#center-punch)).
-2. Put the bit in the chuck. Push it in until it's held mostly by the smooth shank, not the flutes. Tighten using the key in at least two of the three key holes. **Remove the key.**
+2. Put the bit in the chuck. Push it in until it's held mostly by the smooth shank, not the flutes. Tighten the chuck firmly by hand.
 3. Clamp the part as above. Set the depth stop if the hole doesn't go all the way through.
 4. Put on safety glasses. Check sleeves, hair and gloves.
 5. Turn the machine on. Let it come up to speed.
@@ -75,7 +74,6 @@ For holes bigger than about 3/8", drill a smaller **pilot hole** first (a little
 
 ## Common mistakes
 
-- Leaving the chuck key in the chuck.
 - Holding the part by hand.
 - No scrap block underneath, so the drill goes into the vise.
 - Pushing too hard as the drill breaks through, so it grabs and spins the part.

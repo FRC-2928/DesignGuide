@@ -19,8 +19,10 @@ For cutting tube and shaft to length, use the [chop saw](chop-saw.md). It clamps
 
 The band saw isn't accurate to the thousandth, so cut a little long (about 1/16") and finish to the line with a file, sander or the router.
 
+<!--
 !!! tip "Photo needed"
     A photo of our vertical band saw with the upper blade guide, table, blade and vacuum port labeled.
+-->
 
 The saw always has a metal-cutting blade on it. Mentors choose, set and change the blade. If the blade looks damaged, is missing teeth or keeps wandering, stop and tell a mentor.
 

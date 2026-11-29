@@ -6,8 +6,6 @@
 <!--
 Preventing stripped heads and getting them out when it happens.
 
-## When you need this
-
 A **stripped** screw is one where the hex socket in the head has been rounded out, so the key just spins. (People also say "stripped" when the threads in the hole are ruined. That's covered in [Avoiding Cross-Threading](cross-threading.md).)
 
 This happens a lot on FRC robots because #10-32 **button head** screws are everywhere, and their 1/8" hex socket is small and shallow. A stripped screw in a swerve module at competition can mean pulling the module and missing a match. Most of the time you can prevent it.
@@ -43,7 +41,7 @@ If the same button head keeps stripping, ask whether a socket head or a Torx hea
 | Blue (Loctite 242 or 243) | Medium | Hand tools | Most robot bolts. 243 tolerates a little oil on the parts. |
 | Red (Loctite 263 or 271) | High | Heat, then tools | Almost never on a robot. It's meant for things you never take apart. |
 
-Red threadlocker is one of the top causes of stripped screws on FRC robots. Someone used it, and now nobody can get the screw out without stripping it. REV's MAXSwerve guide tells teams to use blue 242 and avoid red. SDS's MK4i guide says to use 242/243 on its bolts.
+Red threadlocker is one of the top causes of stripped screws on FRC robots. Someone used it, and now nobody can get the screw out without stripping it. Our SDS swerve modules call for blue (242 or 243), not red.
 
 Use a small drop on the threads, not the head. Too much gets into the socket and dries there.
 
@@ -97,15 +95,14 @@ Drill the head off with a drill bit about the size of the screw's body, lift the
 - Using a 3 mm key on a 1/8" socket.
 - Torquing with the ball end.
 - Driving screws in with a drill on high speed.
-- Using red Loctite "so it never comes loose."
+- Using red Loctite on a screw you'll need to take out again.
 - Using too much Loctite so it fills the socket.
-- Keeping a stripped screw "for now." Replace it as soon as it's out.
+- Putting a stripped screw back in. Replace it as soon as it's out.
 - Forcing an extractor until it snaps.
 
 ## Learn more
 
 - [VEX: Removing stripped screws](https://kb.vex.com/hc/en-us/articles/360035953051-Removing-V5-Stripped-Screws) shows the cut-a-slot method step by step.
-- [REV: MAXSwerve tips and tricks](https://docs.revrobotics.com/ion-build/motion/maxswerve/maxswerve-tips-and-tricks) has REV's threadlocker advice.
 - [Raider Robotics 4698: Mechanical guide](https://teamguide.pages.dev/Mechanical) covers threadlocker colors.
 - [gm0: Tips and Tricks](https://game-manual-0.readthedocs.io/en/latest/docs/hardware-basics/tips-and-tricks.html)
 -->

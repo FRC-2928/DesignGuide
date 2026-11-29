@@ -4,13 +4,13 @@ Tightening the terminal screws on Kraken motors to spec.
 
 ## When you need this
 
-We use the torque wrench almost only for one job: tightening the **power and CAN terminal screws** on **Kraken X60 and Kraken X44** motors. These screws thread into the motor's built-in Talon FX motor controller. If they're too loose, a wire can come loose or arc. If they're too tight, they strip or damage the controller. WCP and CTRE give an exact torque for each one, so we tighten them with a torque wrench instead of by feel.
+We use the torque wrench almost only for one job: tightening the **power and CAN terminal screws** on **Kraken X60 and Kraken X44** motors. These screws thread into the motor's built-in Talon FX motor controller. If they're too loose, a wire can come loose or arc. If they're too tight, they strip or damage the controller. Each one has an exact torque spec, so we tighten them with a torque wrench instead of by feel.
 
-**Torque** is how hard you twist a screw. WCP gives these values in newton-meters (N·m).
+**Torque** is how hard you twist a screw. These specs are in newton-meters (N·m).
 
 ## Kraken terminal specs
 
-From WCP's Kraken X60 and X44 wiring pages (the values are the same for both motors):
+The values are the same for the X60 and X44:
 
 | Terminal | Screw | Bit | Torque |
 |---|---|---|---|

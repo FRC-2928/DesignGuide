@@ -2,9 +2,7 @@
 
 Keep connectors from being the part that holds the wire in place.
 
-## When you need this
-
-Every time you finish a connection. **Strain relief** means fastening the wire to the robot near the connector, so that when the wire gets pulled, bumped or shaken, the force goes into the fastener and not into the crimp or terminal.
+**Strain relief** means fastening the wire to the robot near the connector, so that when the wire gets pulled, bumped or shaken, the force goes into the fastener and not into the crimp or terminal. Add it every time you finish a connection.
 
 ## Why connectors fail
 
@@ -14,7 +12,7 @@ A connector is built to carry current, not to hold weight or survive tugging. On
 - **Vibration.** The robot shakes the whole match. A wire hanging loose swings back and forth, and every swing bends it right where it enters the connector.
 - **Hits.** Collisions jolt everything. A heavy wire with nothing holding it yanks on its terminal.
 
-Copper wire gets work-hardened when it's bent over and over in the same spot. It gets stiff, then it cracks, often inside the insulation where you can't see it. The robot works in the pit and cuts out on the field.
+Copper wire gets work-hardened when it's bent over and over in the same spot. Eventually it cracks, often inside the insulation where you can't see it. It's one of the most common reasons a robot works in the pit and then loses a device mid-match.
 
 ## Methods
 

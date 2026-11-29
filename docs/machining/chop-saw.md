@@ -16,8 +16,10 @@ The part is clamped in a vise, and you pull a spinning circular blade down throu
 
 Like the band saw, it's a rough cut. Cut about 1/16" long and finish to length on the lathe, router or with a file.
 
+<!--
 !!! tip "Photo needed"
     A photo of our chop saw with the blade guard, vise, handle and trigger, chip deflector and vacuum port labeled.
+-->
 
 The saw always has a metal-cutting blade on it. Mentors choose and change the blade.
 

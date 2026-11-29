@@ -19,8 +19,10 @@ Electronics need room, and the time to find that room is in CAD, before the plat
 
 The PDH, its wiring and every breaker must also be visible for inspection (R613). They don't have to be visible in starting configuration, but you need to be able to show them to an inspector.
 
+<!--
 !!! tip "Photo needed"
     A screenshot of our most recent robot's electronics layout in Onshape, next to a photo of the real belly pan after wiring.
+-->
 
 ## Separate power and signal
 
@@ -57,7 +59,7 @@ The rules already fix the power colors: red (or yellow, white, brown, black with
 
 ## Keeping it serviceable
 
-A robot that can't be fixed quickly is not a good robot. While you route, ask: "If this part died, how fast could I swap it?"
+At events you usually get a few minutes between matches, so think about repairs while you wire. For each part, ask how long it would take to swap it if it died.
 
 - Put connectors (Powerpoles, lever nuts) between the PDH and each motor so you can swap a motor without re-crimping.
 - Don't bundle so many wires together that you have to cut ten zip ties to replace one wire.

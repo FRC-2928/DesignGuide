@@ -67,7 +67,7 @@ Open **Mass properties** and click the part. It now shows a mass (0.046 lb here)
 
 ### Common mistakes
 
-- Leaving parts at the default with no material "to do later."
+- Leaving parts with no material and planning to assign it later.
 - Assigning aluminum to a part that will be 3D printed.
 - Assigning a plastic to a printed part and ignoring infill.
 - Reassigning masses on parts that came from the FRC Design Library.

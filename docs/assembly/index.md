@@ -21,4 +21,4 @@ If you're new, read these in order:
 | [Stripped Screws](stripped-screws.md) | Preventing stripped heads, threadlocker colors, and removal methods. |
 | [Pressing In Bearings](bearings.md) | Press vs slip fit, using an arbor press, and removing bearings. |
 | [Chain](chain.md) | #25 and #35 chain, chain breakers, master links and tensioning. |
-| [Lubricating Swerve Modules](swerve-lubrication.md) | Vendor grease and service guidance for SDS, WCP and REV modules. |
+| [Lubricating Swerve Modules](swerve-lubrication.md) | Greasing and servicing our SDS swerve modules. |

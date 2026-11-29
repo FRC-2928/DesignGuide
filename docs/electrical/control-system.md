@@ -2,10 +2,6 @@
 
 What every box on the robot does and how power and signals flow between them.
 
-## When you need this
-
-Read this before you wire, debug or even mount electronics. When the robot won't enable or a motor won't spin, the fix starts with knowing which box feeds which.
-
 !!! warning "The robot controller is changing for 2027"
 
     Our robots from 2026 and earlier (the ones in the shop right now) all use a roboRIO, and most of this page applies to both. The exact 2027 rules come out with the game manual at Kickoff in January 2027. Until then, treat anything about Systemcore here as "announced, not final." See [Systemcore (2027 and later)](#systemcore-2027-and-later) below.
@@ -32,7 +28,7 @@ flowchart LR
 4. The PDH splits power into separate **branch circuits**, each with its own breaker or fuse. One device per circuit.
 5. Each motor controller, the robot controller and the radio get power from their own PDH channel.
 
-The rules say the battery, connector, main breaker and PDH have to be connected exactly like this with 6 AWG wire or larger, with nothing else added (R609 in the 2026 manual).
+The battery, connector, main breaker and PDH have to be connected exactly like this, with 6 AWG wire or larger and nothing else added (rule R609 in the 2026 manual).
 
 ### Signal path (CAN and Ethernet)
 
@@ -53,8 +49,10 @@ If CAN breaks partway down the chain, every device after the break stops getting
 
 ## Components
 
+<!--
 !!! tip "Photo needed"
     A labeled top-down photo of our most recent robot's electronics board, with each part below called out (battery connector, main breaker, PDH, roboRIO, radio, a motor controller, RSL).
+-->
 
 ### Battery and main breaker
 

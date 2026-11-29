@@ -6,8 +6,6 @@
 <!--
 Breaking, joining and tensioning roller chain.
 
-## When you need this
-
 **Roller chain** is the same kind of chain as on a bike: a loop of links that wraps around two or more **sprockets** (toothed wheels) to carry power from a motor to a wheel, arm or intake. You'll work with chain when you build a mechanism, when you shorten or replace a chain, and when a chain gets loose or jumps off at competition.
 
 Some words you'll see:
@@ -22,13 +20,13 @@ Some words you'll see:
 
 FRC teams mostly use two sizes. The number tells you the pitch in eighths of an inch.
 
-| Chain | Pitch | Working load (WCP) | Typical use |
+| Chain | Pitch | Working load | Typical use |
 |---|---|---|---|
 | #25 | 1/4" | 154 lb | Intakes, conveyors, turrets, light mechanisms |
 | #25H (heavy) | 1/4" | 209 lb | Same as #25, plus small-wheel drivetrains and elevators |
 | #35 | 3/8" | 419 lb | Drivetrains with 6" or larger wheels, arms, wrists |
 
-Working loads are from WCP's [sprockets and chain page](https://docs.wcproducts.com/frc-build-system/belts-chain-and-gears/sprockets-and-chain). #25 and #35 don't fit each other's sprockets or tools.
+#25 and #35 don't fit each other's sprockets or tools.
 
 !!! question "2928: fill in"
     Which chain sizes are on this year's robot, and on which mechanisms?
@@ -43,7 +41,7 @@ A **chain breaker** (chain tool) is a small press. You set a link in it and turn
 2. **Set the chain in the tool** with the pin you want to push lined up exactly with the tool's pin.
 3. **Clamp the chain** if the tool has a clamp screw, so it can't shift.
 4. **Turn the screw slowly** to push the pin. It takes real force, then it suddenly gets easier as the pin moves.
-5. **Stop before the pin comes all the way out** if you want to rejoin the chain with that same pin. Leave the pin sticking into the far outer plate. REV's instructions say to stop before the pin leaves the back plate and to check often. A pin that falls out is very hard to get back in.
+5. **Stop before the pin comes all the way out** if you want to rejoin the chain with that same pin. Leave the pin sticking into the far outer plate. Check often as you turn. A pin that falls out is very hard to get back in.
 6. If you're using a master link instead, push the pin all the way out.
 7. Back the tool off and pull the link apart.
 
@@ -60,7 +58,7 @@ There are two ways to close a loop of chain.
 | | Master link | Pressed link |
 |---|---|---|
 | Speed | Fast, no tool needed | Needs the chain tool |
-| Strength | Weaker. The clip can come off. | REV says a re-pressed pin is stronger than a master link. |
+| Strength | Weaker. The clip can come off. | Stronger than a master link. |
 | Good for | Quick repairs at competition, chain you remove often | Final assembly of chain you won't take off |
 
 When you install a master link:
@@ -70,13 +68,13 @@ When you install a master link:
 3. Slide the clip on so it snaps into the grooves on both pins. Use needle-nose pliers.
 4. Point the closed (rounded) end of the clip the same way the chain moves most of the time. That way, if it catches on something, it's pushed closed instead of open.
 
-REV notes master links can be reused many times but bend with use. Throw away a bent one.
+Master links can be reused many times, but they bend with use. Throw away a bent one.
 
 When you press a pin back in, push until the pin sticks out the same amount on both sides as its neighbors. Then flex that joint with your fingers. If it's stiff, it's pressed too tight. Flex it back and forth, or press the pin a tiny bit the other way until it moves as freely as the others.
 
 ## Tensioning
 
-Chain stretches as it wears. A loose chain skips teeth or falls off. A chain that's too tight adds friction, loads the bearings, and wears everything faster. WCP describes the target as just enough slack for smooth rotation while the chain stays engaged.
+Chain stretches as it wears. A loose chain skips teeth or falls off. A chain that's too tight adds friction, loads the bearings, and wears everything faster. Aim for just enough slack that the chain spins smoothly but stays engaged on the teeth.
 
 Ways to tension chain:
 
@@ -97,7 +95,7 @@ To check tension, push the middle of the longest straight span sideways with a f
 - Pressing a pin back in too tight, leaving one stiff link that bounces and wears.
 - Putting the master link clip on backward or not fully in both grooves.
 - Mixing #25 and #25H chain or sprockets without checking they match.
-- Cranking the chain tight "so it won't fall off."
+- Cranking the chain too tight.
 - Sprockets that aren't lined up, so the chain rides on the side of the teeth.
 - Forgetting safety glasses. Pins and clips fly when they let go.
 

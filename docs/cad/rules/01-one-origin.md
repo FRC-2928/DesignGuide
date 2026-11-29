@@ -67,10 +67,12 @@ That puts each standard plane in a fixed place on the robot:
 5. **Sketch at real positions.** Place sketches and extrudes where the part really goes. If a part needs to be offset from a plane, dimension the sketch from the origin, or use a plane built from the origin.
 6. **In an Assembly, start at the origin.** Insert each Part Studio and attach its origin to the Assembly origin with a Fastened mate. Because the parts were modeled in place, they land where they belong with no further positioning.
 
+<!--
 !!! note "Screenshots and video to add"
     - The feature list of a Part Studio with Origin Cube at the top.
     - The Origin Cube options dialog with the constants and functions option on.
     - An Assembly showing every Part Studio fastened to the origin.
+-->
 
 ### More to read
 

@@ -2,9 +2,7 @@
 
 How to make reliable crimped connections for each connector type we use.
 
-## When you need this
-
-Any time you put a connector on the end of a wire. A **crimp** joins a wire to a metal connector by squeezing them together so hard that the copper strands and the connector act like one piece of metal. Done right, it's stronger and more reliable than solder on a robot that gets slammed around. Done wrong, it looks fine on the bench and falls apart in your second match.
+A **crimp** joins a wire to a metal connector by squeezing them together so hard that the copper strands and the connector act like one piece of metal. A good crimp handles vibration and hits better than solder does, which is why we crimp almost everything on the robot. A bad crimp can look perfectly fine and still pull apart after a few matches.
 
 ## Tools
 
@@ -42,7 +40,7 @@ Too short and the crimp only grabs insulation. Too long and bare copper sticks o
 
 A **ferrule** is a thin metal tube you crimp over stranded wire. It turns a floppy bundle of strands into one solid pin.
 
-Why bother? The PDH and WAGO lever nuts hold wire with a spring clamp. Bare stranded wire can splay, so some strands miss the clamp, or a stray strand touches the next terminal. A ferrule fixes both.
+Ferrules matter because the PDH and WAGO lever nuts hold the wire with a spring clamp. Bare strands can spread out so some miss the clamp, or one stray strand touches the next terminal. A ferrule fixes both.
 
 ![A grey insulated ferrule crimped onto a brown wire, with the copper strands just visible at the tip](images/wire-ferrule-crimped.jpg)
 
@@ -52,7 +50,7 @@ Why bother? The PDH and WAGO lever nuts hold wire with a spring clamp. Bare stra
 4. Crimp with the square or hex crimper. Use a square or hex crimp for the PDH.
 5. Pull test (see below), then insert into the terminal and close the lever.
 
-Check REV's specs for the largest ferrule each PDH terminal accepts. For example, the high-current channels take bare wire up to 8 AWG but ferrules only up to 10 AWG.
+PDH terminals have a size limit for ferrules. For example, the high-current channels take bare wire up to 8 AWG but ferrules only up to 10 AWG.
 
 ### Anderson Powerpole
 
@@ -97,8 +95,10 @@ The battery, the main breaker and the PDH input are wired with **6 AWG** wire (t
 !!! warning
     A battery can deliver hundreds of amps into a short circuit. Do lug work with the battery disconnected, and never let a wrench touch both terminals. Read [Shop Safety](../general/safety.md) first.
 
+<!--
 !!! tip "Photo needed"
     A finished 6 AWG battery lead from our shop: lug crimped, heat shrink on, bolted to a battery. Ideally next to a bad one (crimped with pliers or missing heat shrink).
+-->
 
 ## Testing a crimp
 
@@ -114,10 +114,8 @@ Look before you pull. A good crimp has:
 
 1. Hold the connector in one hand and the wire in the other, close to the connector.
 2. Pull hard and steady for a few seconds. For big wires, pull about as hard as you'd pull to open a stuck door. For tiny signal pins, pull firmly but don't yank.
-3. Nothing should move. Not even a little.
+3. The wire shouldn't move at all.
 4. If the wire slides, stretches out of the barrel or comes off, cut the connector off and redo it. Don't re-crimp the same connector.
-
-A crimp that fails the pull test in the shop is a crimp that would have failed on the field.
 
 ## Common mistakes
 
@@ -127,7 +125,7 @@ A crimp that fails the pull test in the shop is a crimp that would have failed o
 - Stripping too long, leaving bare copper outside the connector.
 - Crimping on the insulation instead of the copper.
 - A Powerpole contact that never clicked into its housing.
-- Skipping the pull test because "it looks fine."
+- Skipping the pull test on a crimp that looks good.
 - Re-crimping a bad connector instead of cutting it off and starting over.
 
 ## Learn more

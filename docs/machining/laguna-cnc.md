@@ -5,13 +5,13 @@ Running a job on the Laguna from stock to finished part.
 !!! warning "Sign-off required"
     You must be signed off by a mentor on the router before you run it. For your first several jobs, a signed-off operator stays at the machine with you. Read [Shop Safety](../general/safety.md) first.
 
-## When you need this
-
-When a released part needs to be cut from sheet or tube. A **CNC router** is a machine with a fast spindle that moves a cutter in X (left-right), Y (front-back) and Z (up-down) under computer control. It cuts our plates, gussets and panels much more accurately than we can by hand.
+A **CNC router** is a machine with a fast spindle that moves a cutter in X (left-right), Y (front-back) and Z (up-down) under computer control. It cuts our plates, gussets and panels much more accurately than we can by hand.
 
 ![Parts of a CNC router](images/cnc-router-parts.jpg)
 
+<!--
 *A generic router, not a Laguna. replace photo with actual router later*
+-->
 
 Our Laguna has been upgraded with a **MASSO G3 controller**, so it runs differently from a stock Laguna. Ignore Laguna's own controller instructions. The MASSO has a touch screen with numbered screens (F1, F2, F3 and so on), and you can also use a keyboard or a handheld jog pendant (MPG). The steps below follow the [MASSO documentation](https://docs.masso.com.au/).
 
@@ -85,8 +85,10 @@ For tubing, the **tube jig** goes on top of the table and clamps the tube in pla
 !!! question "2928: fill in"
     How is the tube jig located on the table, and how is it zeroed? Which way is the tube rotated between operations, and how is each operation labeled in the G-code?
 
+<!--
 !!! tip "Photo needed"
     A photo of the tube jig on the table with a tube clamped in it.
+-->
 
 ### Loading the tool
 

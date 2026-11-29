@@ -2,11 +2,9 @@
 
 Stop vibration and sharp edges from wearing through insulation.
 
-## When you need this
+**Chafing** is when insulation slowly wears away from rubbing, usually where a wire passes through a hole, runs over an edge, or rubs against something. It happens slowly, so you usually don't notice until copper is showing. Once bare wire touches the frame you can get a short, a tripped breaker, or a failed inspection.
 
-Any time a wire passes through a hole, runs over an edge, or rubs against something. **Chafing** is when insulation slowly wears away from rubbing. It happens quietly over weeks of practice. Then one day bare copper touches the aluminum frame, and the robot shorts out, trips a breaker, or fails inspection.
-
-The rules say the robot frame must never carry current and every wire must be isolated from it (R611 in 2026). Inspectors check by measuring resistance between the battery terminals and the frame. A wire chafed down to the copper and touching the frame will fail that check.
+The robot frame must never carry current, and every wire has to be isolated from it (rule R611 in 2026). Inspectors check by measuring resistance between the battery terminals and the frame. A wire chafed down to the copper and touching the frame will fail that check.
 
 ## Where chafing happens
 
@@ -45,8 +43,10 @@ Both add bulk, so leave room for them in CAD.
 
 **Spiral wrap** is a plastic strip wound like a spring around a bundle of wires. You can wrap it on or take it off without unplugging anything, and wires can branch out between the coils. It works well on wires that flex across a joint, as long as there's a little slack.
 
+<!--
 !!! tip "Photo needed"
     Close-ups from our shop or robot of split loom, spiral wrap installed on real wiring, plus a wire passing through a grommet in a plate.
+-->
 
 ## Inspecting for wear
 
@@ -61,7 +61,7 @@ Check for chafing before every event, after any big hit, and whenever someone se
 
 ## Common mistakes
 
-- Passing a wire through a bare hole because "it's only temporary."
+- Running wire through a bare hole while you prototype and never adding the grommet.
 - Deburring the outside of a hole but not the inside of a tube.
 - Wires rubbing on a chain or sprocket that only touch at one end of the mechanism's travel.
 - Grommets in holes that are the wrong size, so they fall out.

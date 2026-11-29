@@ -18,7 +18,7 @@ Our lathe is a small **benchtop lathe** with a three-jaw chuck and a digital rea
 
 The lathe can hurt someone badly because the spinning chuck grabs anything that touches it.
 
-- **Never leave the chuck key in the chuck.** Not for a second. When the spindle starts, the key flies out. Make it a habit: key in your hand or on the bench, never in the chuck.
+- **Never leave the chuck key in the chuck.** If the spindle starts with the key in, it gets thrown. Get in the habit of keeping the key in your hand or on the bench.
 - **No gloves, no loose sleeves, no jewelry, hair tied up.** A glove or sleeve caught by a spinning part pulls your arm in before you can react.
 - **Safety glasses always.** A face shield on top is a good idea for heavy cuts.
 - **Stop the spindle before you measure, adjust or clear chips.** Then wait for it to stop. Don't slow the chuck with your hand.

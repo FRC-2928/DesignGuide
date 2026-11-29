@@ -37,18 +37,6 @@ How to read the size at the end of a name:
 - The letter `p` stands for a decimal point. `M3p5` is M3.5.
 - Heat-set insert names have only the screw size, such as `HSI_10`, `HSI_1d4` and `HSI_M3`.
 
-Values for the screws we use most, so you can sanity check a hole. You never type these numbers. Use the variable.
-
-| Screw | Tap size | Close fit | Clearance fit | Heat-set insert |
-|---|---|---|---|---|
-| #10-32 | 0.159 in | 0.196 in | 0.201 in | `HSI_10`: 0.257 in |
-| #10-24 | 0.150 in | 0.196 in | 0.201 in | `HSI_10`: 0.257 in |
-| 1/4"-20 | 0.201 in | 0.257 in | 0.266 in | `HSI_1d4`: 0.316 in |
-| 5/16"-18 | 0.257 in | 0.323 in | 0.332 in | none |
-| M3 | 2.7 mm | 3.15 mm | 3.30 mm | `HSI_M3`: 4 mm |
-| M4 | 3.5 mm | 4.2 mm | 4.5 mm | `HSI_M4`: 5.6 mm |
-| M5 | 4.5 mm | 5.25 mm | 5.25 mm | `HSI_M5`: 6.5 mm |
-
 See them in use in the [Origin Cube example document](https://cad.onshape.com/documents/321c197a842fc5f1a29e6621/w/fc3cdd5ca7edcd93e02f13cc/e/5abed6fb539ec4f242fdc565).
 
 ## Why
@@ -71,8 +59,10 @@ See them in use in the [Origin Cube example document](https://cad.onshape.com/do
 6. **Generate parts from the sketch.** Belt & Chain Gen reads the pitch diameter from your sketch circle and sets the tooth count. See [Getting Started](../getting-started.md) for installing it.
 7. **Check your work.** Click each dimension. It should show an expression or variable name, not a bare number. Replace any bare number on a power train or a fastener hole.
 
+<!--
 !!! note "Screenshots and video to add"
     - A sketch dimension box showing the `#` variable list.
+-->
 
 ### What can be a plain number
 

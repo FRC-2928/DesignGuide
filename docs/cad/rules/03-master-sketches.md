@@ -48,8 +48,10 @@ The [2026 robot document](https://cad.onshape.com/documents/c41e5b5e0489e0e9413c
 7. **Build blocks from them.** Turn each subsystem's master sketch into block CAD, as described in [Rule 4](04-block-cad.md). Subsystem Part Studios add Origin Cube first, then use **Derived** to bring in the **blocks** they need and build detailed parts on them. Derive a master sketch directly only when there's no block that carries the geometry you need.
 8. **Split carefully.** If one master sketch is so crowded you can't select anything, split it, usually by subsystem or by view. Stop there. Each extra master sketch can't be constrained to the others as easily, so the more you split, the more of the benefit you lose.
 
+<!--
 !!! note "Screenshots and video to add"
     - The Derived feature dialog pulling the intake blocks into the Intake studio.
+-->
 
 ### Common mistakes
 

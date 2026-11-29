@@ -2,8 +2,6 @@
 
 Marking bolts with a paint pen so a loose one is obvious at a glance.
 
-## When you need this
-
 A **torque stripe** is a short line of paint drawn across a bolt head and onto the part next to it, right after the bolt is tightened. If the bolt turns, even a little, the line breaks or the two halves stop lining up. Aircraft and race-car mechanics use the same trick, often with a paint marker or a paste sold as "torque seal."
 
 At competition you have a few minutes between matches. You can't put a wrench on every bolt. With stripes, you can look over the drivetrain in 30 seconds and only touch the bolts that moved.
@@ -25,8 +23,10 @@ Stripe bolts that would hurt you if they backed out, and that you can see withou
 4. **Draw one line** across the bolt head (or nut), across the washer if there is one, and onto the part. Make it about 1/8" wide and long enough to see from a few feet away.
 5. **Let it dry** before you handle that area. Most paint markers are dry to the touch in a few minutes.
 
+<!--
 !!! tip "Photo needed"
     Take a close-up of a striped #10 bolt: one good stripe, and one where the bolt has turned and the line is broken. A beginner learns this faster from a picture than from text.
+-->
 
 ## Inspecting stripes between matches
 
