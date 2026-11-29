@@ -61,11 +61,6 @@ Use the description field for the details.
 | Drivetrain - module spacing update | Specific, easy to find in the history. |
 | Elevator - carriage bearing fix | Says it's a fix and what it fixes. |
 
-| Avoid | Why |
-|---|---|
-| Branch 3 | Says nothing. |
-| Kevin's changes | Doesn't say what the changes are. |
-| test | Never gets cleaned up. |
 
 ### Create a branch
 
@@ -88,7 +83,7 @@ Use the description field for the details.
 
 1. In Versions and history, find your branch and the Main version it came from.
 2. Use the **Compare** option to compare your workspace with its starting version or with Main. Onshape highlights what was added, changed or removed.
-3. Walk the changes with your reviewer. Check that Rules 1, 3 and 5 are followed: Origin Cube is first, geometry is in master sketches, and dimensions use functions.
+3. Walk through the changes with your reviewer. Check the other rules in this document are followed, and that edits made are compatible with what you are merging into.
 
 !!! note "Screenshot to add"
     The compare view showing changed parts highlighted.

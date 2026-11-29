@@ -1,10 +1,10 @@
 # 1. Introduction
 
-Onshape is the browser-based CAD program where all of Team 2928's robot design lives. This guide covers how we use it, so a lot of people can work on the same robot without stepping on each other.
+Onshape is the browser-based CAD program where all of Team 2928's robot design lives. This guide covers how we use it, so a lot of people can work on the same robot at the same time seamlessly.
 
 ## What Onshape is
 
-Onshape runs in a web browser, so there's nothing to install and nothing to email. Everyone edits the same design live, and every change is saved in a history you can go back to. [Onshape provides free access for FRC and FTC teams](https://www.onshape.com/en/education/first-robotics) through its education plan.
+Onshape runs in a web browser, so there's nothing to install. Everyone edits the same design live, and every change is saved in a history you can go back to. It has built in processes for branching (similar to code in github if you are familiar with that), doing releases, support for scripts that anyone can make to streamline their workflow. 
 
 A few words you'll see all through this guide:
 
@@ -19,13 +19,13 @@ A few words you'll see all through this guide:
 
 ## Why 2928 has design rules
 
-A robot is hundreds of parts designed by many people in a few weeks. Without shared habits, parts end up in different positions, sketches get duplicated, and one person's edit breaks someone else's assembly. The [rules in section 3](rules/index.md) are how we avoid that.
+A robot is hundreds of parts designed by many people in a few weeks. Without shared habits, parts end up in different positions, work gets duplicate (or lost), and one person's edit breaks someone else's assembly. The [rules in section 3](rules/index.md) are how we avoid that.
 
-We keep them short on purpose. If a rule is unclear or something is missing, tell a design mentor so we can improve it.
+If anything is unclear or would benifit from extra informatiom, let one of the design mentors know and we can make edits to this guide.
 
 ## Learning resources
 
-You don't need to read all of these before you start. If you're new, begin with the FRCDesign.org Learning Course.
+You don't need to read all of these before you start. If you're new to onshape, begin with the FRCDesign.org Learning Course, its fantastic for getting you up to speed with how onshape is used for FRC.
 
 | Resource | What it gives you |
 |---|---|
@@ -40,6 +40,6 @@ You don't need to read all of these before you start. If you're new, begin with 
 
 ## Our 2026 robot as an example
 
-The [2026 robot document](https://cad.onshape.com/documents/c41e5b5e0489e0e9413cd997/w/2ffbdb1c9cd280eb809d5198/e/99871744b623f46b84ba0ae9) is the best example of everything in this guide. Open it next to each rule and look at how the sketches, Part Studios and assemblies are laid out.
+The [2026 robot document](https://cad.onshape.com/documents/c41e5b5e0489e0e9413cd997/w/2ffbdb1c9cd280eb809d5198/e/99871744b623f46b84ba0ae9) is the best example we have (so far) of everything in this guide. Open it next to each rule and look at how the sketches, Part Studios and assemblies are laid out.
 
 **Next:** [2. Getting Started](getting-started.md)

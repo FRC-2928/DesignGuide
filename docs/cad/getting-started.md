@@ -7,7 +7,7 @@ Before you model anything, do three things: get into the team's Onshape, install
 1. Ask a design mentor to invite you to the 2928 team in Onshape. Use the email address they send the invite to.
 2. Open the invitation email, click the link, and create your Onshape account (or sign in if you already have one). Use the education account so you get the full free plan.
 3. Open the Onshape home page and confirm you can see the team's documents, including the 2026 robot document.
-4. If you can't see the team documents, stop and ask a mentor. Don't make a second account.
+4. If you can't see the team documents, stop and ask a mentor or other CAD student, they can help guide you.
 
 The FRCDesign.org course has a [Course Setup section](https://frcdesign.org/learning-course/) covering account setup, performance tuning and the documents page for brand-new users.
 
@@ -32,7 +32,7 @@ FeatureScripts only work inside Part Studios, not assemblies. You only need to a
 6. Close the dialog. The tool now shows in the same dropdown.
 
 !!! tip
-    Press **S** in a Part Studio to open the shortcut toolbar, then add your favorite custom features there so they're one click away.
+    Press **S** in a Part Studio to open the shortcut toolbar, then add your favorite custom features there so they're easy to access.
 
 The [FeatureScript help page on FRCDesign.org](https://frcdesign.org/resources/featurescript-help/) and [Onshape's custom feature help](https://cad.onshape.com/help/Content/customfeature.htm) cover the same steps with more detail.
 
@@ -42,11 +42,9 @@ The [FeatureScript help page on FRCDesign.org](https://frcdesign.org/resources/f
 2. Add it to your account. It's free.
 3. Open a Part Studio or Assembly. The app appears as a panel on the right side of the screen.
 
-If these steps look different on your screen, follow the current instructions in the Required Course Tools part of the [FRCDesign.org course setup](https://frcdesign.org/learning-course/). Tell a mentor so we can update this page.
-
 ## Step 3: Add the recommended FeatureScripts
 
-These aren't required, but we use them constantly. Several come in bundles, so one install adds several tools. All are listed on [FRCDesign.org's FeatureScripts page](https://frcdesign.org/resources/featurescripts/).
+These aren't required, but we use them constantly. Several come in bundles, so one install adds several tools. All are listed on [FRCDesign.org's FeatureScripts page](https://frcdesign.org/resources/featurescripts/). If you find any other featurescripts that are particularly useful, let us know and we can add to the list.
 
 | FeatureScript | What it does | Where to get it |
 |---|---|---|
@@ -68,6 +66,3 @@ Tube Converter can be slow, so put it at the end of the Part Studio's feature li
 - **Start every Part Studio with Origin Cube.** See [Rule 1](rules/01-one-origin.md).
 - **Look at the 2026 robot document first.** It's the best example of how we lay things out.
 - **Ask early.** If a sketch turns red or an assembly looks wrong, ask a teammate before you delete anything. Onshape keeps history, so most mistakes can be undone.
-- **Use a recent version of Chrome.** Big assemblies get slow, so close tabs you don't need.
-
-**Next:** start with [3. Design Guidelines](rules/index.md).
