@@ -67,14 +67,14 @@ Use the description field for the details.
 1. Open the document and open the **Versions and history** panel.
 2. Make sure there's a version of Main to start from. If the latest state of Main isn't saved as a version, ask a mentor or create one: use the create version option in the panel and name it clearly, such as "V12 - before wrist pivot".
 3. Right-click that version and choose **Branch to create workspace**.
+
+    ![Versions and history panel with the right-click menu open on V53, Branch to create workspace highlighted](../images/rule2-branch-menu.png){ width="620" }
+
+    *Right-click a version of Main (here V53) and choose Branch to create workspace. Each colored line on the left is a branch, and the labels show where each one is now.*
+
 4. Type the branch name and a short description.
 5. Click **Create**. Leave the option to open the new workspace checked.
 6. Look at the top of the screen and confirm the workspace name shows your branch, not Main. Do your work only after this check.
-
-<!--
-!!! note "Screenshot to add"
-    The Versions and history panel with the right-click menu showing Branch to create workspace.
--->
 
 ### Work on the branch
 
@@ -87,10 +87,12 @@ Use the description field for the details.
 2. Use the **Compare** option to compare your workspace with its starting version or with Main. Onshape highlights what was added, changed or removed.
 3. Walk through the changes with your reviewer. Check the other rules in this document are followed, and that edits made are compatible with what you are merging into.
 
-<!--
-!!! note "Screenshot to add"
-    The compare view showing changed parts highlighted.
--->
+Here's a real compare from our 2026 block CAD: the branch "post squindexer indexing" against V28. Drag the slider to wipe between them. Onshape highlights parts that differ in blue for the branch and red for V28. In the compare panel's feature list, **≠** marks a feature that changed and an arrow marks one that only exists in one of the two versions.
+
+<div class="compare" markdown>
+![Branch: post squindexer indexing](../images/rule2-compare-branch.png)
+![V28](../images/rule2-compare-main.png)
+</div>
 
 ### Merge into Main
 

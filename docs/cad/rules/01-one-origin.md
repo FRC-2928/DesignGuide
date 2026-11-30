@@ -63,16 +63,20 @@ That puts each standard plane in a fixed place on the robot:
 1. **Make or open a Part Studio.** Use the tab name that fits the mechanism, such as "Intake".
 2. **Add Origin Cube first.** Open the custom features dropdown at the right end of the toolbar, or press S, and choose Origin Cube. If you haven't installed it yet, see [Getting Started](../getting-started.md).
 3. **Keep the constants and functions on.** Origin Cube imports hole-size variables and power train functions through its All variables and All functions options, which are on by default. Leave them on, because Rule 5 depends on them. Leave the origin object as Cube and the origin location as Top, so the cube hangs below the floor with its top face on it, and leave the mate connector on so you can attach to the origin in assemblies. Origin Cube warns you if it isn't the first feature.
-4. **Check the feature list.** Origin Cube must be at the very top. If something is above it, drag Origin Cube above it. Nothing should be above it except the Origin and standard planes.
-5. **Sketch at real positions.** Place sketches and extrudes where the part really goes. If a part needs to be offset from a plane, dimension the sketch from the origin, or use a plane built from the origin.
-6. **In an Assembly, start at the origin.** Insert each Part Studio and attach its origin to the Assembly origin with a Fastened mate. Because the parts were modeled in place, they land where they belong with no further positioning.
 
-<!--
-!!! note "Screenshots and video to add"
-    - The feature list of a Part Studio with Origin Cube at the top.
-    - The Origin Cube options dialog with the constants and functions option on.
-    - An Assembly showing every Part Studio fastened to the origin.
--->
+    ![Origin Cube dialog with All functions and All variables checked](../images/rule1-origin-cube-options.png){ width="560" }
+
+    *The default settings: Cube, Top, and both All functions and All variables checked.*
+
+4. **Check the feature list.** Origin Cube must be at the very top. If something is above it, drag Origin Cube above it. Nothing should be above it except the Origin and standard planes.
+
+    ![Feature list with Origin Cube as the first feature](../images/rule1-feature-list.png){ width="220" }
+
+    *The Intake Part Studio: Origin Cube sits right under the default geometry, before the Derived features and everything else.*
+
+5. **Sketch at real positions.** Place sketches and extrudes where the part really goes. If a part needs to be offset from a plane, dimension the sketch from the origin, or use a plane built from the origin.
+6. **In an Assembly, start at the origin.** Insert each Part Studio. Since they were modeled in palce they land where they belong with no further positioning. Group parts and fix to the origin if stationary.
+
 
 ### More to read
 
